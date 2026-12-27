@@ -6,7 +6,7 @@ updated: 2026-12-27
 ---
 # stt-tts: development context
 
-**Start here.** Clone `stt-tts`, `switchboard-at-home`, `sah-agents` and `agents_at_home` from github.com/DanielAyer side by side. Run `python3 agents_at_home/dev/devctx.py load stt-tts` and read its output. It includes this file and the working rules.
+**Start here.** Clone `agents_at_home` from github.com/DanielAyer, then the other repos listed in its `dev/system.md`, all side by side. Run `python3 agents_at_home/dev/devctx.py load stt-tts` and read its output. It includes this file and the working rules.
 
 ## 1. Now
 
